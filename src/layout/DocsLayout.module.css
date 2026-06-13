@@ -1,0 +1,101 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ─── Sidebar ─────────────────────────────────────────────────────────────── */
+.sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 32px 0;
+  border-right: 1px solid rgba(0, 0, 0, 0.07);
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.logo {
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.logoName {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f0f0f;
+  letter-spacing: -0.01em;
+}
+
+.logoVersion {
+  font-size: 11px;
+  color: #aaa;
+  font-weight: 400;
+}
+
+.navGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.navGroupLabel {
+  padding: 0 24px 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #bbb;
+}
+
+.navLink {
+  display: block;
+  padding: 7px 24px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #666;
+  border-radius: 0;
+  transition: color 150ms ease, background 150ms ease;
+  cursor: pointer;
+}
+
+.navLink:hover {
+  color: #0f0f0f;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.navLinkActive {
+  color: #0f0f0f;
+  font-weight: 500;
+  background: rgba(0, 0, 0, 0.05);
+  border-left: 2px solid #6c47ff;
+  padding-left: 22px;
+}
+
+.navLinkSub {
+  padding-left: 36px;
+  font-size: 13px;
+}
+
+.navLinkSub.navLinkActive {
+  padding-left: 34px;
+}
+
+/* ─── Content ─────────────────────────────────────────────────────────────── */
+.content {
+  flex: 1;
+  min-width: 0;
+  padding: 56px 64px 80px;
+  max-width: 860px;
+}
+
+@media (max-width: 768px) {
+  .sidebar { display: none; }
+  .content { padding: 32px 24px 64px; }
+}

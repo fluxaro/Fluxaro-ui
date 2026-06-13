@@ -1,0 +1,287 @@
+.page {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* ─── Topbar ─────────────────────────────────────────────────────────────── */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 48px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  z-index: 100;
+}
+
+.brand {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f0f0f;
+  letter-spacing: -0.01em;
+}
+
+.topbarLinks {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topbarLink {
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  padding: 7px 14px;
+  border-radius: 8px;
+  transition: color 150ms ease, background 150ms ease;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+}
+
+.topbarLink:hover {
+  color: #0f0f0f;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+/* ─── Hero ─────────────────────────────────────────────────────────────────── */
+.hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 96px 48px 80px;
+  text-align: center;
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6c47ff;
+  background: rgba(108, 71, 255, 0.07);
+  border: 1px solid rgba(108, 71, 255, 0.15);
+  border-radius: 100px;
+  padding: 5px 14px;
+  margin-bottom: 28px;
+}
+
+.heroTitle {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: #0f0f0f;
+  margin-bottom: 20px;
+}
+
+.heroSubtitle {
+  font-size: 18px;
+  color: #888;
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 480px;
+  margin: 0 auto 40px;
+}
+
+.heroCtas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 80px;
+}
+
+.ctaPrimary {
+  display: inline-flex;
+  align-items: center;
+  height: 42px;
+  padding: 0 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #6c47ff, #a855f7);
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(108, 71, 255, 0.35);
+  cursor: pointer;
+  transition: box-shadow 200ms ease, transform 200ms ease;
+  text-decoration: none;
+  font-family: inherit;
+}
+
+.ctaPrimary:hover {
+  box-shadow: 0 8px 24px rgba(108, 71, 255, 0.45);
+  transform: translateY(-1px);
+}
+
+.ctaSecondary {
+  display: inline-flex;
+  align-items: center;
+  height: 42px;
+  padding: 0 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+  text-decoration: none;
+  font-family: inherit;
+}
+
+.ctaSecondary:hover {
+  background: #f5f5f5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+}
+
+/* ─── Button grid ─────────────────────────────────────────────────────────── */
+.previewSection {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 48px 96px;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #bbb;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.card {
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.cardDark {
+  background: #0f0f0f;
+  border-color: rgba(255,255,255,0.07);
+}
+
+.cardGrad {
+  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  border-color: rgba(255,255,255,0.07);
+}
+
+.cardMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cardName {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0f0f0f;
+}
+
+.cardNameLight { color: #ffffff; }
+
+.cardDesc {
+  font-size: 12px;
+  color: #aaa;
+  line-height: 1.5;
+}
+
+.cardPreview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.02);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+.cardPreviewDark {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(255,255,255,0.06);
+}
+
+/* ─── Install strip ──────────────────────────────────────────────────────── */
+.installStrip {
+  background: #fafafa;
+  border-top: 1px solid rgba(0,0,0,0.07);
+  border-bottom: 1px solid rgba(0,0,0,0.07);
+  padding: 40px 48px;
+  text-align: center;
+}
+
+.installLabel {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 12px;
+}
+
+.installCode {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #0f0f0f;
+  color: #e2e2e2;
+  font-family: 'Fira Code', 'Cascadia Code', monospace;
+  font-size: 14px;
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+
+/* ─── Footer ─────────────────────────────────────────────────────────────── */
+.footer {
+  padding: 32px 48px;
+  border-top: 1px solid rgba(0,0,0,0.07);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footerText {
+  font-size: 13px;
+  color: #ccc;
+}
+
+.footerLinks {
+  display: flex;
+  gap: 20px;
+}
+
+.footerLink {
+  font-size: 13px;
+  color: #bbb;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.footerLink:hover { color: #666; }
+
+@media (max-width: 768px) {
+  .heroTitle { font-size: 36px; }
+  .grid { grid-template-columns: 1fr; }
+  .topbar { padding: 16px 24px; }
+  .hero { padding: 64px 24px 48px; }
+  .previewSection { padding: 0 24px 64px; }
+}

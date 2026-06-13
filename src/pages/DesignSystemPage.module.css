@@ -1,0 +1,57 @@
+/* Spacing visualizer */
+.spacingRow {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.spacingItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.spacingBar {
+  background: #6c47ff;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.spacingLabel {
+  font-size: 12px;
+  font-family: 'Fira Code', monospace;
+  color: #888;
+}
+
+/* Radius visualizer */
+.radiusRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.radiusItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.radiusBox {
+  width: 56px;
+  height: 56px;
+  background: rgba(108, 71, 255, 0.1);
+  border: 1.5px solid rgba(108, 71, 255, 0.3);
+}
+
+.radiusLabel {
+  font-size: 12px;
+  font-weight: 500;
+  color: #555;
+}
+
+.radiusValue {
+  font-size: 11px;
+  font-family: 'Fira Code', monospace;
+  color: #aaa;
+}

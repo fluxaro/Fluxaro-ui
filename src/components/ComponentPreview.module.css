@@ -1,0 +1,67 @@
+.root {
+  margin-bottom: 56px;
+  scroll-margin-top: 32px;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f0f0f;
+  letter-spacing: -0.01em;
+}
+
+.tag {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #6c47ff;
+  background: rgba(108, 71, 255, 0.08);
+  border: 1px solid rgba(108, 71, 255, 0.14);
+  border-radius: 6px;
+  padding: 2px 8px;
+}
+
+.description {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  max-width: 520px;
+}
+
+/* Preview box */
+.preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 96px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.previewLight {
+  background: #f8f8f8;
+}
+
+.previewDark {
+  background: #0f0f0f;
+}
+
+.previewGradient {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.divider {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.06);
+  margin: 48px 0;
+}

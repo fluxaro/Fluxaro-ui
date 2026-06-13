@@ -1,0 +1,63 @@
+.root {
+  position: relative;
+  background: #0f0f0f;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.lang {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.copy {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.4);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: color 150ms ease, background 150ms ease;
+  font-family: inherit;
+}
+
+.copy:hover {
+  color: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.copiedState {
+  color: #4ade80 !important;
+}
+
+.pre {
+  margin: 0;
+  padding: 20px;
+  overflow-x: auto;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #e2e2e2;
+  tab-size: 2;
+}
+
+/* Minimal syntax tinting */
+.pre .kw  { color: #c084fc; }
+.pre .fn  { color: #67e8f9; }
+.pre .str { color: #86efac; }
+.pre .cmt { color: rgba(255,255,255,0.25); font-style: italic; }
+.pre .tag { color: #fca5a5; }
+.pre .atr { color: #fdba74; }
